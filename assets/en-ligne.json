@@ -12,7 +12,7 @@
   "terminale/voies-fibres": {
     "niveau": "Terminale",
     "titre": "TP 3 – Sprint ou course de fond : quelles voies métaboliques, quelles fibres ? (microscope virtuel)",
-    "en_ligne": false
+    "en_ligne": true
   },
   "terminale/entrainement-dopage": {
     "niveau": "Terminale",
