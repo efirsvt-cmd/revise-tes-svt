@@ -27,6 +27,6 @@
   "terminale/revision-mouvement-volontaire": {
     "niveau": "Terminale",
     "titre": "Chapitre 2 · Révision – Le cerveau et le mouvement volontaire (fiches, cartes mémoire, exercices variés, défi)",
-    "en_ligne": false
+    "en_ligne": true
   }
 }
