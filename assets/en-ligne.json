@@ -17,7 +17,7 @@
   "terminale/entrainement-dopage": {
     "niveau": "Terminale",
     "titre": "TP 4 – Le muscle s’adapte : entraînement et dopage (simulateur, enquête antidopage)",
-    "en_ligne": false
+    "en_ligne": true
   },
   "premiere/arbres-genealogiques": {
     "niveau": "Première",
