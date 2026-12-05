@@ -28,5 +28,15 @@
     "niveau": "Terminale",
     "titre": "Chapitre 2 · Révision – Le cerveau et le mouvement volontaire (fiches, cartes mémoire, exercices variés, défi)",
     "en_ligne": true
+  },
+  "terminale/regulation-glycemie": {
+    "niveau": "Terminale",
+    "titre": "Chapitre 3 (suite) · Activité 2 – Qui commande les flux de glucose ? (expériences historiques, microscope, simulateur, laboratoire cellulaire)",
+    "en_ligne": false
+  },
+  "terminale/diabetes": {
+    "niveau": "Terminale",
+    "titre": "Chapitre 3 (suite) · Activité 3 – Consultation de diabétologie : deux patients, deux diabètes (examens, microscope, simulateur de traitements)",
+    "en_ligne": false
   }
 }
