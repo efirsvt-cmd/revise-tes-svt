@@ -32,11 +32,11 @@
   "terminale/regulation-glycemie": {
     "niveau": "Terminale",
     "titre": "Chapitre 3 (suite) · Activité 2 – Qui commande les flux de glucose ? (expériences historiques, microscope, simulateur, laboratoire cellulaire)",
-    "en_ligne": false
+    "en_ligne": true
   },
   "terminale/diabetes": {
     "niveau": "Terminale",
     "titre": "Chapitre 3 (suite) · Activité 3 – Consultation de diabétologie : deux patients, deux diabètes (examens, microscope, simulateur de traitements)",
-    "en_ligne": false
+    "en_ligne": true
   }
 }
