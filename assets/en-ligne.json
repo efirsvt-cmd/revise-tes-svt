@@ -37,6 +37,6 @@
   "terminale/diabetes": {
     "niveau": "Terminale",
     "titre": "Chapitre 3 (suite) · Activité 3 – Consultation de diabétologie : deux patients, deux diabètes (examens, microscope, simulateur de traitements)",
-    "en_ligne": true
+    "en_ligne": false
   }
 }
