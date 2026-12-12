@@ -38,5 +38,10 @@
     "niveau": "Terminale",
     "titre": "Chapitre 3 (suite) · Activité 3 – Consultation de diabétologie : deux patients, deux diabètes (examens, microscope, simulateur de traitements)",
     "en_ligne": false
+  },
+  "premiere/cinetique-enzymatique": {
+    "niveau": "Première",
+    "titre": "Chapitre 4 · Activité 3 – La cinétique enzymatique (ExAO virtuelle de la catalase, simulateur de la lactase)",
+    "en_ligne": false
   }
 }
