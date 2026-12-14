@@ -42,6 +42,6 @@
   "premiere/cinetique-enzymatique": {
     "niveau": "Première",
     "titre": "Chapitre 4 · Activité 3 – La cinétique enzymatique (ExAO virtuelle de la catalase, simulateur de la lactase)",
-    "en_ligne": false
+    "en_ligne": true
   }
 }
