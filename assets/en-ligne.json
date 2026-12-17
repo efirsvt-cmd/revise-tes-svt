@@ -43,5 +43,10 @@
     "niveau": "Première",
     "titre": "Chapitre 4 · Activité 3 – La cinétique enzymatique (ExAO virtuelle de la catalase, simulateur de la lactase)",
     "en_ligne": true
+  },
+  "premiere/synthese-enzymes": {
+    "niveau": "Première",
+    "titre": "Chapitre 4 · Question de synthèse – Le rôle des enzymes (entraînement en 6 étapes)",
+    "en_ligne": false
   }
 }
