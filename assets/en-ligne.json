@@ -48,5 +48,10 @@
     "niveau": "Première",
     "titre": "Chapitre 4 · Question de synthèse – Le rôle des enzymes (entraînement en 6 étapes)",
     "en_ligne": true
+  },
+  "terminale/revision-contraction-atp": {
+    "niveau": "Terminale",
+    "titre": "Chapitre 3 · Révision – Contraction musculaire et apport d’énergie (définitions, arguments, schéma bilan, hypothèses, QCM)",
+    "en_ligne": true
   }
 }
