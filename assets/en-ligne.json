@@ -53,5 +53,10 @@
     "niveau": "Terminale",
     "titre": "Chapitre 3 · Révision – Contraction musculaire et apport d’énergie (définitions, arguments, schéma bilan, hypothèses, QCM)",
     "en_ligne": true
+  },
+  "terminale/revision-glycemie": {
+    "niveau": "Terminale",
+    "titre": "Chapitre 3 (suite) · Révision – Le contrôle des flux de glucose (mots croisés, tri des arguments, boucle de régulation, laboratoire, vrai ou faux)",
+    "en_ligne": true
   }
 }
